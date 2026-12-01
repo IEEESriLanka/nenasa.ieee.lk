@@ -1,17 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About – Nenasa</title>
+
   <!-- Fonts and Icons -->
   <link rel="preconnect" href="https://fonts.gstatic.com">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
   <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
   <style>
-    /* Reuse the same colour palette and variables from the home page */
     :root {
       --bg-light: #ffffff;
       --text-light: #212529;
@@ -21,12 +23,14 @@
       --card-bg-light: #ffffff;
       --card-bg-dark: #1e1e1e;
     }
+
     body {
       font-family: 'Poppins', sans-serif;
       background-color: var(--bg-light);
       color: var(--text-light);
       transition: background-color 0.3s, color 0.3s;
     }
+
     header {
       background-color: var(--bg-light);
       transition: background-color 0.3s;
@@ -47,28 +51,71 @@
       background-repeat: no-repeat;
     }
 
-    /* Card hover effect */
     .card-hover {
       transition: transform 0.3s, box-shadow 0.3s;
     }
+
     .card-hover:hover {
       transform: translateY(-5px);
       box-shadow: 0 10px 25px rgba(0,0,0,0.1);
     }
+
     footer {
       background-color: var(--bg-light);
       color: var(--text-light);
       padding: 2rem 0;
     }
-    /* Smooth scroll */
+
     html {
       scroll-behavior: smooth;
     }
 
-    .team-member {
-        width: 350px;
-        height: 350px; 
-        object-fit:cover;
+    /* ==========================================
+       NENASA OC 2026 - CIRCULAR TEAM PROFILES
+       ========================================== */
+
+    #team .card {
+      border-radius: 16px;
+      background: #ffffff;
+      box-shadow: 0 4px 18px rgba(20, 40, 65, 0.07);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    #team .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(20, 40, 65, 0.12);
+    }
+
+    #team img.team-member {
+      width: 160px;
+      height: 160px;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 25%;
+      padding: 0;
+      border: 4px solid #ffffff;
+      outline: 2px solid #e1eaf3;
+      box-shadow: 0 7px 18px rgba(18, 43, 66, 0.14);
+    }
+
+    #team .card h5 {
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    #team .card p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 575px) {
+      #team img.team-member {
+        width: 145px;
+        height: 145px;
+      }
     }
 
     .img-fluid {
@@ -81,336 +128,451 @@
 
   </style>
 </head>
+
 <body>
+
   <!-- Header and Navigation -->
   <header class="fixed-top">
     <nav class="navbar navbar-expand-lg navbar-light">
       <div class="container-fluid">
         <a class="navbar-brand" href="./index"></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
+
         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
           <ul class="navbar-nav align-items-lg-center">
+
             <li class="nav-item">
               <a class="nav-link" href="./index">Home</a>
             </li>
+
             <li class="nav-item">
               <a class="nav-link" href="./competitions">Competitions</a>
             </li>
+
             <li class="nav-item">
               <a class="nav-link" href="./programs">Workshops</a>
             </li>
+
             <li class="nav-item">
               <a class="nav-link active" href="./about">About</a>
             </li>
+
             <li class="nav-item">
-              <!-- chng -->
               <a class="nav-link" href="./contact">Contact</a>
             </li>
+
           </ul>
         </div>
       </div>
     </nav>
   </header>
+
   <main class="mt-5 pt-2">
+
     <!-- Mission Statement Section -->
     <section id="mission" class="py-5">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-10" data-aos="fade-up">
+
             <h2 class="text-center fw-bold mb-4">About Us</h2>
             <br>
-            <p class="lead nenasa_para">Nenasa (නැණස) is a volunteer-driven initiative by the IEEE Sri Lanka Section SIGHT, dedicated to transforming STEM education across Sri Lanka. We believe every student, regardless of background, deserves the opportunity to explore science, technology, engineering, and mathematics in an engaging, practical, and inspiring way.
-            <br><br>
-            Through workshops, training programs, mobile labs, and community partnerships, Nenasa empowers both students and teachers with the tools, knowledge, and confidence to thrive in the digital age.
-            <br><br>
-            Together, we’re building a future where STEM is for everyone.</p><br>
 
-            <div class="row g-3 mt-4 justify-content-center" data-aos="fade-up" data-aos-delay="100">
+            <p class="lead nenasa_para">
+              Nenasa (නැණස) is a volunteer-driven initiative by the IEEE Sri Lanka Section SIGHT, dedicated to transforming STEM education across Sri Lanka. We believe every student, regardless of background, deserves the opportunity to explore science, technology, engineering, and mathematics in an engaging, practical, and inspiring way.
+              <br><br>
+              Through workshops, training programs, mobile labs, and community partnerships, Nenasa empowers both students and teachers with the tools, knowledge, and confidence to thrive in the digital age.
+              <br><br>
+              Together, we’re building a future where STEM is for everyone.
+            </p>
+            <br>
+
+            <div class="row g-3 mt-4 justify-content-center"
+                 data-aos="fade-up"
+                 data-aos-delay="100">
+
               <div class="col-4 text-center">
-                <img src="assets/img/nenasa_Logo.png" alt="Nenasa-logo" class="img-fluid w-75 mx-auto d-block">
+                <img
+                  src="assets/img/nenasa_Logo.png"
+                  alt="Nenasa-logo"
+                  class="img-fluid w-75 mx-auto d-block">
               </div>
+
               <div class="col-4 text-center">
-                <img src="assets/img/SIGHT-logo.png" alt="SIGHT-logo" class="img-fluid w-75 mx-auto d-block">
+                <img
+                  src="assets/img/SIGHT-logo.png"
+                  alt="SIGHT-logo"
+                  class="img-fluid w-75 mx-auto d-block">
               </div>
+
               <div class="col-4 text-center">
-                <img src="assets/img/IEEE-SL.png" alt="IEEE-SL" class="img-fluid w-75 mx-auto d-block">
+                <img
+                  src="assets/img/IEEE-SL.png"
+                  alt="IEEE-SL"
+                  class="img-fluid w-75 mx-auto d-block">
               </div>
+
             </div>
 
           </div>
         </div>
       </div>
     </section>
-    <!-- Meet the Team Section -->
- <!-- Meet the Team Section -->
-<section id="team" class="py-5 bg-light">
-  <div class="container">
-    <div class="text-center mb-5" data-aos="fade-up">
-      <h2 class="fw-bold">Meet the Nenasa Team 2026</h2>
-    </div>
 
-    <div class="row g-4">
-      <!-- Chair -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Rashmitha Nishshanka.jpeg"
-            alt="Rashmitha Nishshanka"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Rashmitha Nishshanka</h5>
-          <p class="text-muted">Chair</p>
-        </div>
-      </div>
 
-      <!-- Lead - Secretary -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Omesha Nethmini.png"
-            alt="Omesha Nethmini"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Omesha Nethmini</h5>
-          <p class="text-muted">Secretary</p>
-        </div>
-      </div>
+    <!-- ====================================
+         MEET THE NENASA TEAM 2026
+         ==================================== -->
 
-      <!-- Vice Chair - Program and Delivery -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Thilarah Gunarathne.jpg"
-            alt="Thilarah Gunarathne"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Thilarah Gunarathne </h5>
-          <p class="text-muted">Vice Chair - Program & Delivery</p>
-        </div>
-      </div>
+    <section id="team" class="py-5 bg-light">
+      <div class="container">
 
-      <!-- Public Visibility Coordinator -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Thinuka Vinjaya.png"
-            alt="Thinuka Vinjaya"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Thinuka Vinjaya</h5>
-          <p class="text-muted">Vice Chair - Public Visibility</p>
+        <div class="text-center mb-5" data-aos="fade-up">
+          <h2 class="fw-bold">Meet the Nenasa Team 2026</h2>
         </div>
-      </div>
 
-      <!-- Vice Chair  Finance & Partnership -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Lohansi Paranahewa.jpg"
-            alt="Devanga Lohansi"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Devanga Lohansi</h5>
-          <p class="text-muted">Vice Chair - Finance & Partnership</p>
-        </div>
-      </div>
+        <div class="row g-4">
 
-      <!-- Program and Delivery -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Dureksha Arangala.jpeg"
-            alt="Dureksha Arangala"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Dureksha Arangala</h5>
-          <p class="text-muted">Program Coordinator</p>
-        </div>
-      </div>
+          <!-- Chair -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
 
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Linal Devdun.jpg"
-            alt="Linal Devdun"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Linal Devdun</h5>
-          <p class="text-muted">Program Coordinator</p>
-        </div>
-      </div>
-      
-      <!-- Logistics Coordinator -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Nishadha Jayasooriya.JPEG"
-            alt="Nishadha Jayasooriya"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Nishadha Jayasooriya</h5>
-          <p class="text-muted">Logistics Coordinator</p>
-        </div>
-      </div>
+              <img
+                src="assets/img/oc26/Rashmitha Nishshanka.jpeg"
+                alt="Rashmitha Nishshanka"
+                class="mb-3 mx-auto d-block team-member">
 
-      <!-- Proposal Writer -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Emasha Chathuni.jpeg"
-            alt="Emasha Chathuni"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Emasha Medakanda</h5>
-          <p class="text-muted">Proposal Writer</p>
-        </div>
-      </div>
+              <h5 class="fw-bold mb-1">Rashmitha Nishshanka</h5>
+              <p class="text-muted">Chair</p>
 
-      <!-- Content Writer -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Samudi Himansha.jpeg"
-            alt="Samudi Himansha"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Samudi Himansha</h5>
-          <p class="text-muted">Content Writer</p>
-        </div>
-      </div>
+            </div>
+          </div>
 
-      <!-- Partnerships Coordinator -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Chanupa Niduwara.png"
-            alt="Chanupa Niduwara"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Chanupa Niduwara</h5>
-          <p class="text-muted">Partnerships Coordinator</p>
-        </div>
-      </div>
+          <!-- Secretary -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
 
-      <!-- Industry Engagement Coordinator -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Ishara_Sewmini.jpeg"
-            alt="Ishara Sewmini"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Ishara Sewmini</h5>
-          <p class="text-muted">⁠Coordinator Finance</p>
-        </div>
-      </div>
+              <img
+                src="assets/img/oc26/Omesha Nethmini.png"
+                alt="Omesha Nethmini"
+                class="mb-3 mx-auto d-block team-member">
 
-      <!-- Design -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Sasanka Gunasekara.jpeg"
-            alt="Sasanka Gunasekara"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Binal Gunasekara</h5>
-          <p class="text-muted">Design Coordinator</p>
-        </div>
-      </div>
+              <h5 class="fw-bold mb-1">Omesha Nethmini</h5>
+              <p class="text-muted">Secretary</p>
 
-      <!-- Program and Delivery -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Udan Dinujaya.jpg"
-            alt="Udan Dinujaya"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Udan Dinujaya</h5>
-          <p class="text-muted">Social Media Coordinator</p>
-        </div>
-      </div>
+            </div>
+          </div>
 
-      <!-- Webmaster -->
-      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card card-hover text-center h-100 p-4 border-0">
-          <img
-            src="assets/img/oc26/Anuja Sandil.jpeg"
-            alt="Anuja Sandil"
-            class="mb-3 mx-auto d-block team-member"
-          />
-          <h5 class="fw-bold mb-1">Anuja Sandil</h5>
-          <p class="text-muted">Webmaster</p>
+          <!-- Vice Chair - Program and Delivery -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Thilarah Gunarathne.jpg"
+                alt="Thilarah Gunarathne"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Thilarah Gunarathne</h5>
+              <p class="text-muted">Vice Chair - Program &amp; Delivery</p>
+
+            </div>
+          </div>
+
+          <!-- Vice Chair - Public Visibility -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Thinuka Vinjaya.png"
+                alt="Thinuka Vinjaya"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Thinuka Vinjaya</h5>
+              <p class="text-muted">Vice Chair - Public Visibility</p>
+
+            </div>
+          </div>
+
+          <!-- Vice Chair - Finance and Partnership -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Lohansi Paranahewa.jpg"
+                alt="Devanga Lohansi"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Devanga Lohansi</h5>
+              <p class="text-muted">Vice Chair - Finance &amp; Partnership</p>
+
+            </div>
+          </div>
+
+          <!-- Program Coordinator -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Dureksha Arangala.jpeg"
+                alt="Dureksha Arangala"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Dureksha Arangala</h5>
+              <p class="text-muted">Program Coordinator</p>
+
+            </div>
+          </div>
+
+          <!-- Program Coordinator -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Linal Devdun.jpg"
+                alt="Linal Devdun"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Linal Devdun</h5>
+              <p class="text-muted">Program Coordinator</p>
+
+            </div>
+          </div>
+
+          <!-- Logistics Coordinator -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Nishadha Jayasooriya.JPEG"
+                alt="Nishadha Jayasooriya"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Nishadha Jayasooriya</h5>
+              <p class="text-muted">Logistics Coordinator</p>
+
+            </div>
+          </div>
+
+          <!-- Proposal Writer -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Emasha Chathuni.jpeg"
+                alt="Emasha Chathuni"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Emasha Medakanda</h5>
+              <p class="text-muted">Proposal Writer</p>
+
+            </div>
+          </div>
+
+          <!-- Content Writer -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Samudi Himansha.jpeg"
+                alt="Samudi Himansha"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Samudi Himansha</h5>
+              <p class="text-muted">Content Writer</p>
+
+            </div>
+          </div>
+
+          <!-- Partnerships Coordinator -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Chanupa Niduwara.png"
+                alt="Chanupa Niduwara"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Chanupa Niduwara</h5>
+              <p class="text-muted">Partnerships Coordinator</p>
+
+            </div>
+          </div>
+
+          <!-- Finance Coordinator -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Ishara_Sewmini.jpeg"
+                alt="Ishara Sewmini"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Ishara Sewmini</h5>
+              <p class="text-muted">Coordinator Finance</p>
+
+            </div>
+          </div>
+
+          <!-- Design Coordinator -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Sasanka Gunasekara.jpeg"
+                alt="Sasanka Gunasekara"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Binal Gunasekara</h5>
+              <p class="text-muted">Design Coordinator</p>
+
+            </div>
+          </div>
+
+          <!-- Social Media Coordinator -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Udan Dinujaya.jpg"
+                alt="Udan Dinujaya"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Udan Dinujaya</h5>
+              <p class="text-muted">Social Media Coordinator</p>
+
+            </div>
+          </div>
+
+          <!-- Webmaster -->
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card card-hover text-center h-100 px-3 py-4 border-0">
+
+              <img
+                src="assets/img/oc26/Anuja Sandil.jpeg"
+                alt="Anuja Sandil"
+                class="mb-3 mx-auto d-block team-member">
+
+              <h5 class="fw-bold mb-1">Anuja Sandil</h5>
+              <p class="text-muted">Webmaster</p>
+
+            </div>
+          </div>
+
         </div>
       </div>
-      
-    </div>
-  </div>
-</section>
+    </section>
 
   </main>
+
   <!-- Footer -->
   <footer class="text-center pt-4 pb-4">
     <div class="container">
-      <!-- Logos row: partner - main - partner -->
+
+      <!-- Logos -->
       <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap mb-3">
-        <!-- Partner (left) -->
-        <img src="assets/img/nenasa_Logo.png" alt="Partner logo 1"
-            class="img-fluid" style="height:36px" loading="lazy">
-        <!-- Main site logo (center) -->
-        <img src="assets/img/SIGHT-logo.png" alt="Main site logo"
-            class="img-fluid" style="height:48px" loading="lazy">
-        <!-- Partner (right) -->
-        <img src="assets/img/IEEE-SL.png" alt="Partner logo 2"
-            class="img-fluid" style="height:36px" loading="lazy">
+
+        <img
+          src="assets/img/nenasa_Logo.png"
+          alt="Partner logo 1"
+          class="img-fluid"
+          style="height:36px"
+          loading="lazy">
+
+        <img
+          src="assets/img/SIGHT-logo.png"
+          alt="Main site logo"
+          class="img-fluid"
+          style="height:48px"
+          loading="lazy">
+
+        <img
+          src="assets/img/IEEE-SL.png"
+          alt="Partner logo 2"
+          class="img-fluid"
+          style="height:36px"
+          loading="lazy">
+
       </div>
 
-      <!-- Social links -->
+      <!-- Social Links -->
       <ul class="list-unstyled d-flex justify-content-center gap-3 fs-4 mb-3">
+
         <li>
-          <a href="https://www.facebook.com/share/1HcgRAAKkG/" target="_blank" rel="noopener"
-            class="text-decoration-none text-body" aria-label="Facebook">
+          <a
+            href="https://www.facebook.com/share/1HcgRAAKkG/"
+            target="_blank"
+            rel="noopener"
+            class="text-decoration-none text-body"
+            aria-label="Facebook">
             <i class="bi bi-facebook"></i>
           </a>
         </li>
+
         <li>
-          <a href="https://www.instagram.com/ieeenenasa?igsh=cmxsMmJudm5hamdl" target="_blank" rel="noopener"
-            class="text-decoration-none text-body" aria-label="Instagram">
+          <a
+            href="https://www.instagram.com/ieeenenasa?igsh=cmxsMmJudm5hamdl"
+            target="_blank"
+            rel="noopener"
+            class="text-decoration-none text-body"
+            aria-label="Instagram">
             <i class="bi bi-instagram"></i>
           </a>
         </li>
+
         <li>
-          <a href="https://www.linkedin.com/company/ieee-nenasa/" target="_blank" rel="noopener"
-            class="text-decoration-none text-body" aria-label="LinkedIn">
+          <a
+            href="https://www.linkedin.com/company/ieee-nenasa/"
+            target="_blank"
+            rel="noopener"
+            class="text-decoration-none text-body"
+            aria-label="LinkedIn">
             <i class="bi bi-linkedin"></i>
           </a>
         </li>
+
         <li>
-          <a href="contact.html"
-            class="text-decoration-none text-body" aria-label="Email">
+          <a
+            href="contact.html"
+            class="text-decoration-none text-body"
+            aria-label="Email">
             <i class="bi bi-envelope"></i>
           </a>
         </li>
+
       </ul>
 
-      <!-- Copyright / claims -->
-      <p class="mb-1 small">&copy; <span id="year"></span> IEEE Sri Lanka Section. All rights reserved.</p>
-      <p class="mb-0 small text-muted">
-        Design & Developed by Nenasa Project
+      <p class="mb-1 small">
+        &copy; <span id="year"></span> IEEE Sri Lanka Section.
+        All rights reserved.
       </p>
+
+      <p class="mb-0 small text-muted">
+        Design &amp; Developed by Nenasa Project
+      </p>
+
     </div>
   </footer>
 
   <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
   <script>
-    // Set current year in footer
-    document.getElementById('year').textContent = new Date().getFullYear();
-    // Initialise AOS animations
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+
     AOS.init({ once: true });
   </script>
+
 </body>
 </html>
